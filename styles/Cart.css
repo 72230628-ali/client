@@ -1,0 +1,164 @@
+/* src/styles/Cart.css */
+
+.cart {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.cart-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid #e5e7eb;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+}
+
+.cart-card h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.6rem;
+}
+
+.cart-empty {
+  margin-top: 0.5rem;
+  color: #6b7280;
+}
+
+/* Items */
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 0.75rem;
+}
+
+.cart-item-main h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.cart-item-details {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Actions */
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.cart-qty button {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cart-remove {
+  background: transparent;
+  border: none;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* Summary */
+
+.cart-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  border-top: 1px solid #000000;
+  padding-top: 0.9rem;
+}
+
+.cart-total {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.cart-total span {
+  color: #1d4ed8;
+}
+
+.cart-summary-actions {
+  display: flex;
+  justify-content: center;       /* ⬅ center horizontally */
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 0.5rem;
+}
+/* Blue buttons */
+.btn-primary,
+.btn-outline {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Filled blue button */
+.btn-primary {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  box-shadow: 0 5px 14px rgba(29, 78, 216, 0.4);
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+}
+
+/* "Outline" button but also blue */
+.btn-outline {
+  background: rgba(29, 78, 216, 0.1);
+  color: #1d4ed8;
+  border: 1px solid #1d4ed8;
+}
+
+.btn-outline:hover {
+  background: rgba(29, 78, 216, 0.2);
+}
+
+
+/* Responsive */
+
+@media (max-width: 640px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

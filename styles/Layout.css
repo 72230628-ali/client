@@ -1,0 +1,212 @@
+/* src/styles/Layout.css */
+
+/* Basic page layout */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fb;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.main-content {
+  flex: 1;
+  padding: 1.5rem 1rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #1d4ed8);
+  color: #e5e7eb;
+  padding: 0.75rem 1.25rem;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.5);
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.logo-text {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-size: 1.1rem;
+}
+
+/* Menu */
+
+.navbar-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #e5e7eb;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-link {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.nav-link:hover {
+  background: rgba(15, 23, 42, 0.5);
+  transform: translateY(-1px);
+}
+
+/* 🔵 Cart link as a round shape */
+
+.nav-cart-link {
+  position: relative;
+  padding: 0; /* override normal nav-link padding */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* round cart shape */
+.cart-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9); /* dark navy */
+  border: 1px solid #60a5fa;         /* light blue border */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+.nav-cart-link:hover .cart-circle {
+  background: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.4);
+  transform: translateY(-1px);
+}
+
+/* badge on the corner of the shape */
+.cart-badge {
+  position: absolute;
+  right: -4px;
+  top: -4px;
+  background: #f97316;
+  color: #111827;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px #0f172a;
+}
+
+/* Mobile menu */
+
+@media (max-width: 768px) {
+  .navbar-inner {
+    flex-wrap: wrap;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    width: 100%;
+    flex-direction: column;
+    margin-top: 0.75rem;
+    display: none;
+  }
+
+  .navbar-links-open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 0.4rem 0.75rem;
+  }
+}
+
+/* Footer – matching the Navbar gradient */
+.footer {
+  background: linear-gradient(90deg, #0f172a, #1d4ed8); /* SAME AS NAVBAR */
+  color: #e5e7eb;
+  text-align: center;
+  padding: 1.8rem 0.9rem;
+  margin-top: 1rem;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 -2px 12px rgba(15, 23, 42, 0.45);
+}
+
+.footer-brand {
+  color: #93c5fd; /* light blue highlight text */
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.footer-main {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+.footer-sub {
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+/* LOGIN BUTTON IN NAVBAR */
+.nav-login-btn {
+  padding: 0.35rem 1rem;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  color: white !important;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+  transition: 0.25s ease;
+}
+
+.nav-login-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(29, 78, 216, 0.55);
+}

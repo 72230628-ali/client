@@ -1,0 +1,162 @@
+/* ======================================================= */
+/* LOGIN PAGE */
+/* ======================================================= */
+
+.login {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f3f4f6; /* Clean light background */
+}
+
+/* ======================================================= */
+/* LOGIN CARD WITH BACKGROUND IMAGE */
+/* ======================================================= */
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 2rem 1.8rem;
+  border-radius: 1.4rem;
+  position: relative;
+  overflow: hidden;
+
+  /* 👇 Background image ONLY for the card */
+  background-image: url("C:\Users\aliys\OneDrive\Documents\426\client\src\asets\Login.png");
+  background-size: cover;
+  background-position: center;
+
+  /* Glass overlay */
+  background-color: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.45);
+
+  animation: fadeIn 0.7s ease;
+  color: #ffffff;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.login-card h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.login-sub {
+  text-align: center;
+  color: #e5e7eb;
+  margin: 0.4rem 0 1.4rem;
+}
+
+/* ======================================================= */
+/* FORM */
+/* ======================================================= */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.login-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.login-row label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.login-row input {
+  padding: 0.75rem 1rem;
+  border-radius: 0.9rem;
+
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: white;
+
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.login-row input::placeholder {
+  color: #dbeafe;
+}
+
+.login-row input:focus {
+  border-color: #93c5fd;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 12px rgba(147, 197, 253, 0.55);
+}
+
+/* ======================================================= */
+/* BUTTON */
+/* ======================================================= */
+
+.login-btn {
+  width: 100%;
+  padding: 0.85rem 0;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px rgba(29, 78, 216, 0.45);
+  transition: 0.25s ease;
+}
+
+.login-btn:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* ======================================================= */
+/* FOOTER TEXT */
+/* ======================================================= */
+
+.login-footer {
+  margin-top: 1.4rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #e0e7ff;
+}
+
+.login-footer div {
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+/* ======================================================= */
+/* RESPONSIVE */
+/* ======================================================= */
+
+@media (max-width: 600px) {
+  .login-card {
+    padding: 1.6rem 1.3rem;
+  }
+
+  .login-card h2 {
+    font-size: 1.7rem;
+  }
+}

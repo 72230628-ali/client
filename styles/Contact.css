@@ -1,0 +1,198 @@
+/* ========================================= */
+/* CONTACT PAGE LAYOUT */
+/* ========================================= */
+
+.contact {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f5f7fb; /* clean page background */
+}
+
+/* ========================================= */
+/* CONTACT CARD WITH IMAGE BACKGROUND */
+/* ========================================= */
+
+.contact-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 2rem 1.8rem;
+  border-radius: 1.4rem;
+
+  position: relative;
+  overflow: hidden;
+
+  /* Your background image INSIDE the card only */
+  background-image: url("C:\Users\aliys\OneDrive\Documents\426\client\src\asets\Contact.png");
+  background-size: cover;
+  background-position: center;
+
+  /* Glass overlay for readability */
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(14px);
+
+  color: #ffffff;
+  animation: fadeIn 0.7s ease;
+}
+
+/* dark soft overlay */
+.contact-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 1;
+  backdrop-filter: blur(4px);
+}
+
+.contact-card * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ========================================= */
+/* TEXT + HEADERS */
+/* ========================================= */
+
+.contact-card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.9rem;
+  text-align: center;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.contact-card p {
+  text-align: center;
+  color: #dbeafe;
+  margin-bottom: 1.1rem;
+}
+
+/* ========================================= */
+/* FORM */
+/* ========================================= */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-row label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e0e7ff;
+}
+
+.form-row input,
+.form-row textarea {
+  padding: 0.75rem 0.95rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.form-row input::placeholder,
+.form-row textarea::placeholder {
+  color: #cbd5e1;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+  border-color: #60a5fa;
+  background: rgba(255, 255, 255, 0.23);
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+}
+
+/* ========================================= */
+/* BUTTON */
+/* ========================================= */
+
+.contact-btn {
+  background: #1d4ed8;
+  border: none;
+  padding: 0.75rem 0;
+  border-radius: 999px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 8px 25px rgba(29, 78, 216, 0.35);
+}
+
+.contact-btn:hover {
+  background: #2563eb;
+}
+
+/* Success message */
+.contact-success {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #bbf7d0;
+  font-weight: 600;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-card {
+    padding: 1.6rem 1.2rem;
+  }
+  .contact-card h2 {
+    font-size: 1.7rem;
+  }
+}
+/* ===========================
+   MenStyle Info Bar Above Contact
+   =========================== */
+
+.contact-info-bar {
+  background: linear-gradient(90deg, #0f172a, #1d4ed8);
+  color: #e5e7eb;
+  padding: 0.9rem;
+  border-radius: 10px;
+  margin: 1rem auto 1.5rem;
+  width: 95%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+
+  box-shadow: 0 3px 14px rgba(15, 23, 42, 0.45);
+}
+
+.info-item {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .contact-info-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.6rem;
+  }
+}

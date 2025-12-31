@@ -1,0 +1,212 @@
+/* src/styles/Products.css */
+
+/* Center the whole products section */
+.products {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* center all children */
+  text-align: center;         /* center text */
+}
+
+/* Header Section */
+.products-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #111827;
+  text-align: center;
+}
+
+.products-header p {
+  margin-top: 0.2rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Filters Section */
+.products-filters {
+  display: flex;
+  justify-content: center;    /* center filter buttons */
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.filter-btn {
+  background: white;
+  border: 1px solid #d1d5db;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: #374151;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter-btn:hover {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.filter-btn-active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #eff6ff;
+}
+
+/* Products Grid (centered) */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  justify-items: center;         /* center each card */
+  width: 100%;
+}
+
+.products-empty {
+  margin-top: 1rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Product Card */
+.product-card {
+  background: white;
+  border-radius: 0.9rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;           /* center card content */
+  text-align: center;            /* center card text */
+  width: 100%;
+  max-width: 270px;              /* keeps card centered nicely */
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.product-image-wrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.product-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .product-image-wrapper img {
+  transform: scale(1.05);
+}
+
+.product-body {
+  padding: 0.9rem 0.95rem 1.1rem;
+  width: 100%;
+}
+
+/* Card text centered */
+.product-body h3 {
+  margin: 0;
+  margin-bottom: 0.15rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.product-category {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.product-price {
+  margin: 0.5rem 0;
+  font-weight: 600;
+  color: #111827;
+  text-align: center;
+}
+
+/* Size + Add to Cart centered */
+.product-size-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* center selector */
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.85rem;
+}
+
+.product-size-row select {
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+}
+
+/* Button centered */
+.product-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.products-search {
+  width: 60%;
+  max-width: 400px;
+  padding: 10px 14px;
+  margin: 10px auto 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: block;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.products-search:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+  outline: none;
+}
+/* 🔵 Add to Cart button (Blue style) */
+.product-btn {
+  background: #1d4ed8; /* blue */
+  color: white;
+  border: none;
+  outline: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  justify-content: center;
+  display: inline-flex;
+  transition: 0.25s ease;
+  box-shadow: 0 6px 16px rgba(29, 78, 216, 0.25);
+}
+
+.product-btn:hover {
+  background: #2563eb; /* lighter blue */
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+  transform: translateY(-2px);
+}
+
+.product-btn:active {
+  transform: scale(0.98);
+  background: #1e40af;
+}

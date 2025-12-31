@@ -1,0 +1,138 @@
+/* =========================================
+   Global responsive base for MenStyle
+   Import this once in App.js
+   ========================================= */
+
+/* Make sizing predictable everywhere */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll and keep layout centered */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Images always scale inside their container */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Main layout containers share same max-width */
+.main-content,
+.navbar-inner,
+.footer,
+.about,
+.products,
+.home,
+.contact,
+.cart {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Small horizontal padding on all main sections */
+.home,
+.products,
+.about,
+.contact,
+.cart {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* Let cards / grids always use full available width */
+.products-grid,
+.about-card-grid,
+.category-grid,
+.home-featured-grid,
+.home-strip,
+.home-highlight-inner {
+  width: 100%;
+}
+
+/* =========================================
+   BREAKPOINTS
+   ========================================= */
+
+/* Large tablets / small laptops */
+@media (max-width: 1024px) {
+  .home-hero,
+  .about-hero {
+    height: auto;
+    min-height: 260px; /* keep nice hero look */
+  }
+}
+
+/* Tablets & mobile */
+@media (max-width: 768px) {
+  /* Make body text slightly smaller but same look */
+  body {
+    font-size: 15px;
+  }
+
+  .navbar-inner {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  /* Hero & about sections keep same design, just tighter */
+  .home-hero,
+  .about-hero {
+    border-radius: 1rem;
+  }
+
+  .home-hero-overlay,
+  .about-hero-overlay {
+    padding: 1.1rem 1.1rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  /* Grids: keep same style, show one column at a time on small screen
+     (same cards, same design, just stacked for readability) */
+  .products-grid,
+  .about-card-grid,
+  .category-grid,
+  .home-featured-grid,
+  .home-strip {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  /* MenStyle Promise */
+  .home-highlight-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Very small phones */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-text {
+    font-size: 0.9rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

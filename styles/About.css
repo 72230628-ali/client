@@ -1,0 +1,192 @@
+/* ============================================== */
+/* MAIN LAYOUT */
+/* ============================================== */
+.about {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  animation: fadeIn 0.9s ease;
+}
+
+/* Fade effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
+
+/* ============================================== */
+/* HERO SECTION */
+/* ============================================== */
+.about-hero {
+  position: relative;
+  height: 240px;
+  border-radius: 1.4rem;
+  overflow: hidden;
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(248, 250, 252, 0.7);
+
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(239, 68, 68, 0.85),
+      rgba(59, 130, 246, 0.85),
+      rgba(255, 255, 255, 0.6)
+    ),
+    url("C:\Users\aliys\OneDrive\Documents\426\client\src\asets\about.png");
+
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 1.8rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #f9fafb;
+  text-shadow: 0px 6px 20px rgba(0, 0, 0, 0.9);
+}
+
+.about-hero-overlay h1 {
+  margin: 0;
+  font-size: 2.3rem;
+  font-weight: 800;
+}
+
+.about-hero-overlay p {
+  margin-top: 0.4rem;
+  max-width: 520px;
+  font-size: 1rem;
+  color: #e5e7eb;
+}
+
+/* ============================================== */
+/* SILVER–BLUE QUOTE BOX */
+/* ============================================== */
+
+.about-quote {
+  text-align: center;
+  padding: 1.6rem 1.8rem;
+  border-radius: 1.4rem;
+
+  /* Silver + Blue gradient */
+  background: linear-gradient(
+    135deg,
+    rgba(232, 240, 255, 0.9),
+    rgba(203, 219, 255, 0.88),
+    rgba(245, 249, 255, 0.9)
+  );
+
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+  border: 1px solid rgba(180, 197, 230, 0.7);
+  backdrop-filter: blur(14px);
+}
+
+.about-quote-text {
+  margin: 0;
+  font-style: italic;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.55;
+}
+
+.about-quote-author {
+  margin-top: 0.7rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a;
+  opacity: 0.7;
+}
+
+
+
+/* ============================================== */
+/* PREMIUM CARD COLORS FOR MENSTYLE */
+/* ============================================== */
+
+/* ============================================== */
+/* PREMIUM CARD COLORS – BLUE + GRAY + WHITE */
+/* ============================================== */
+
+.about-card {
+  border-radius: 1.2rem;
+  padding: 1.5rem 1.2rem 1.4rem;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+
+  /* Stronger mix of white, gray and blue */
+  background: linear-gradient(
+    135deg,
+    #f9fafb,   /* soft white */
+    #e5e7eb,   /* light gray */
+    #dbeafe,   /* pale blue */
+    #eff6ff    /* soft blue-white */
+  );
+
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.18);
+  transition: 0.28s ease;
+}
+
+/* subtle blue glow on hover */
+.about-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left,
+    rgba(37, 99, 235, 0.18),
+    transparent 55%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 55px rgba(15, 23, 42, 0.27);
+  border-color: #93c5fd;
+}
+
+.about-card:hover::before {
+  opacity: 1;
+}
+
+/* Icon box on top of each card – also blue/gray/white */
+.icon-shape {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 1rem auto;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #f3f4f6,   /* light gray */
+    #e5e7eb,
+    #dbeafe    /* soft blue */
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(148, 163, 184, 0.9);
+  box-shadow:
+    0 8px 20px rgba(15, 23, 42, 0.25),
+    0 4px 10px rgba(148, 163, 184, 0.5);
+
+  transition: 0.3s ease;
+}
+
+.about-card:hover .icon-shape {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow:
+    0 12px 26px rgba(37, 99, 235, 0.4),
+    0 6px 18px rgba(15, 23, 42, 0.3);
+}

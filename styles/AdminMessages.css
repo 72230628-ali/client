@@ -1,0 +1,93 @@
+
+.admin-messages-page {
+  min-height: 100vh;
+  padding: 90px 1.5rem 3rem;
+  background: #0b1120;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Poppins",
+    sans-serif;
+}
+
+.admin-messages-page > * {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.admin-messages-header {
+  margin-bottom: 1.8rem;
+}
+
+.admin-messages-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.admin-messages-header p {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+.admin-messages-empty {
+  max-width: 1100px;
+  margin: 2rem auto;
+  text-align: center;
+  color: #9ca3af;
+}
+
+/* LIST */
+
+.admin-messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-message-card {
+  background: radial-gradient(circle at top left, #1f2937, #020617 70%);
+  border-radius: 18px;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.9);
+}
+
+.admin-message-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.admin-message-header-row h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.admin-message-email {
+  font-size: 0.85rem;
+  color: #93c5fd;
+}
+
+.admin-message-date {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.admin-message-body {
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 640px) {
+  .admin-messages-page {
+    padding: 80px 1rem 2.5rem;
+  }
+
+  .admin-message-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
